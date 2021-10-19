@@ -1,1 +1,1 @@
-Welcome to the OSB wiki!
+OSB wiki!
